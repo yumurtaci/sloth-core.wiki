@@ -71,6 +71,9 @@ Connect to local host with mavros
 roslaunch mavros px4.launch fcu_url:="udp://:14540@127.0.0.1:14557"
 ```
 Take-off
+```bash
+commander takeoff
+```
 
 ## Running SITL Using the Core Repository
 
@@ -115,13 +118,13 @@ source devel/setup.bash
 roslaunch state_machine sim_state_machine.launch
 ```
 
-**Terminal 4** - Repeat the last trajectory
+**Terminal 4** - Repeat the last trajectory (optional)
 
 ```bash
 rosservice call /planner/trigger 1 0 0 0 0.1
 ```
 
-**Terminal 5** - Data logging
+**Terminal 5** - Data logging (optional)
 
 ```bash
 rosbag record -a
